@@ -1,0 +1,48 @@
+{
+  "compiler": "g++.exe (Rev4, Built by MSYS2 project) 16.2.0",
+  "flags": [
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "results": [
+    {
+      "source": "test1.cpp",
+      "input": "",
+      "output": "The area of the rectangle is 12\nThe area of the circle is 12.56\nThe area of the square is 25",
+      "expected": "The area of the rectangle is 12\nThe area of the circle is 12.56\nThe area of the square is 25",
+      "exit_code": 0,
+      "sha256": "a537a756ab3c465771734b4a1eecfcc5f590693ff2bab43e0ab78ef71021c127"
+    },
+    {
+      "source": "test2.cpp",
+      "input": "",
+      "output": "3 4\n1 2\n3 4",
+      "expected": "3 4\n1 2\n3 4",
+      "exit_code": 0,
+      "sha256": "732981d3c5912e418bc896c73ad573c7855230c5e42ffdfe9efdcc54f76cefa5"
+    },
+    {
+      "source": "test3.cpp",
+      "input": "",
+      "output": "2 2",
+      "expected": "2 2",
+      "exit_code": 0,
+      "sha256": "dc1c64d2af2d78973cf1f42967e27ba2a41e4e208fc6df69e4d8828b0cbe02aa"
+    }
+  ],
+  "corrections": [
+    {
+      "source": "test3.cpp",
+      "before": "delete pb;",
+      "after": "delete pd;",
+      "reason": "通过new Derived返回的原始指针释放完整对象。Base2没有虚析构函数，通过Base2*删除Derived对象属于未定义行为。"
+    }
+  ],
+  "screenshots": {
+    "test1.png": "联想截图_20261127201142.png",
+    "test2.png": "联想截图_20261127202334.png",
+    "test3.png": "联想截图_20261127202907.png"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "compiler": "g++.exe (Rev4, Built by MSYS2 project) 16.2.0",
+  "flags": [
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "results": [
+    {
+      "source": "test1.cpp",
+      "input": "",
+      "output": "Rectangle Area: 50\nRectangle Perimeter: 30\nCircle Area: 153.938\nCircle Perimeter: 43.9823",
+      "expected": "Rectangle Area: 50\nRectangle Perimeter: 30\nCircle Area: 153.938\nCircle Perimeter: 43.9823",
+      "exit_code": 0,
+      "sha256": "f3d1855940b2029cd17f204206ac26846a206a12c6a72b6b4a72826b82856f2e"
+    },
+    {
+      "source": "test2.cpp",
+      "input": "",
+      "output": "Point(1, 2)\nPoint(2, 3)\nPoint(1, 2)\nPoint(2, 3)\nPoint(1, 2)",
+      "expected": "Point(1, 2)\nPoint(2, 3)\nPoint(1, 2)\nPoint(2, 3)\nPoint(1, 2)",
+      "exit_code": 0,
+      "sha256": "c5303d55d1b4cd5915dbc80f91cf5ddf699e7c082a1a70e135f9c6ff7a56f222"
+    }
+  ],
+  "source_files": {
+    "test1.cpp": "test.cpp",
+    "test2.cpp": "test2.cpp"
+  },
+  "screenshots": {
+    "test1.png": "联想截图_20261204195218.png",
+    "test2.png": "联想截图_20261204195759.png"
+  }
+}

@@ -7,6 +7,7 @@
 | week3 | [第三周](week3/) | [实验报告](week3/reports/高级语言程序设计实验报告.docx) | [源码](week3/src/) | [截图](week3/screenshots/) |
 | week4 | [第四周](week4/) | [实验报告](week4/reports/高级语言程序设计实验报告.docx) | [源码](week4/src/) | [截图](week4/screenshots/) |
 | week5 | [第五周](week5/) | [实验报告](week5/reports/高级语言程序设计实验报告.docx) | [源码](week5/src/) | [截图](week5/screenshots/) |
+| week6 | [第六周](week6/) | [实验报告](week6/reports/高级语言程序设计实验报告.docx) | [源码](week6/src/) | [截图](week6/screenshots/) |
 
 姓名：聂宇  
 学号：2026302192092  

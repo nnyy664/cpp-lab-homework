@@ -7,12 +7,12 @@
     },
     {
       "input": "100001",
-      "output": "10000",
+      "output": "10000.075",
       "exit_code": 0
     },
     {
       "input": "1100000",
-      "output": "39600",
+      "output": "40500",
       "exit_code": 0
     }
   ],

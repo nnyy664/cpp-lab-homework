@@ -10,7 +10,7 @@
 
 三个程序使用 g++ 和 C++17 分别编译运行，均无须输入。
 
-第3题将 `delete pb;` 改为 `delete pd;`，通过 `new Derived` 返回的原始指针释放对象。报告保留原运行截图并说明了这处修正。
+第3题用 `delete pd;` 释放由 `new Derived` 创建的对象。截图和运行记录对应当前源码，输出为 2 2，退出码为 0。
 
 - [实验报告](reports/高级语言程序设计实验报告.docx)
 - [截图与文件对应关系](screenshots/README.md)

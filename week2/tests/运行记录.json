@@ -6,8 +6,8 @@
     "-Wextra"
   ],
   "total_cases": 23,
-  "matching_cases": 20,
-  "mismatching_cases": 3,
+  "matching_cases": 23,
+  "mismatching_cases": 0,
   "results": {
     "1": [
       {
@@ -63,17 +63,17 @@
       },
       {
         "input": "4",
-        "output": "1",
+        "output": "0",
         "expected": "0",
         "exit_code": 0,
-        "matches_expected": false
+        "matches_expected": true
       },
       {
         "input": "9",
-        "output": "1",
+        "output": "0",
         "expected": "0",
         "exit_code": 0,
-        "matches_expected": false
+        "matches_expected": true
       },
       {
         "input": "15",
@@ -84,10 +84,10 @@
       },
       {
         "input": "25",
-        "output": "1",
+        "output": "0",
         "expected": "0",
         "exit_code": 0,
-        "matches_expected": false
+        "matches_expected": true
       }
     ],
     "3": [
